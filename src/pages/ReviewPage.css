@@ -1,0 +1,83 @@
+.review-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  .review-header {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .review-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+  }
+  
+  .review-card h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #333;
+  }
+  
+  .model-viewer {
+    border-radius: 12px;
+    margin-top: 20px;
+  }
+  
+  .review-info h4 {
+    margin-top: 20px;
+    font-weight: 600;
+  }
+  
+  .reviews-list {
+    margin-top: 10px;
+  }
+  
+  .review-item {
+    background-color: #f9f9f9;
+    padding: 16px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    border: 1px solid #e2e2e2;
+  }
+  
+  .review-item strong {
+    font-size: 16px;
+    color: #333;
+  }
+  
+  .review-item p {
+    margin: 5px 0 0;
+  }
+  
+  .review-form {
+    margin-top: 30px;
+  }
+  
+  .review-form input,
+  .review-form textarea,
+  .review-form select {
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    padding: 10px;
+  }
+  
+  .review-form button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    background: #007bff;
+    color: white;
+    font-weight: 500;
+    border: none;
+    transition: background 0.3s;
+  }
+  
+  .review-form button:hover {
+    background: #0056b3;
+  }
+  

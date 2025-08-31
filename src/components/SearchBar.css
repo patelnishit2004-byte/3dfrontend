@@ -1,0 +1,99 @@
+body {
+    background-color: #fdfaf3;  /* Soft cream background */
+    font-family: 'Arial', sans-serif;
+    color: #333;  /* Dark text for contrast */
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #222; /* Darker title for emphasis */
+    margin-bottom: 20px;
+}
+
+/* Search Bar Styling */
+.search-container {
+    width: 100%;
+    max-width: 2200px;
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border: 2px solid #ddd;
+    border-radius: 30px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    padding: 5px 15px;
+}
+
+.search-bar {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    padding: 12px 0;
+}
+
+.search-icon {
+    background: transparent;
+    border: none;
+    color: #aaa;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.search-icon:hover {
+    color: #4CAF50;
+}
+
+/* Category Button Styling */
+.categories {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.category-btn {
+    background-color: #fff;
+    border: 2px solid #ddd;
+    border-radius: 20px;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #333;
+}
+
+.category-btn.active {
+    background-color: #FFEBCC;  /* Soft orange active category */
+    border-color: #FFB74D;
+    color: #222;
+}
+
+.category-btn:hover {
+    background-color: #FFF3E0;
+    border-color: #FFB74D;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+    
+    .search-container {
+        max-width: 100%;
+    }
+
+    .category-btn {
+        flex: 1 1 45%;  /* Flexible category button layout */
+        text-align: center;
+    }
+}

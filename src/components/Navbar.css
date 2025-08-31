@@ -1,0 +1,346 @@
+/* General Navbar Styling */
+.navbar {
+    display: flex;
+    flex-direction: row;
+    background: linear-gradient(135deg, #ffa500, #ff6347);
+    color: white;
+    padding: 12px 20px;  /* Reduced padding */
+    width: 100%;
+}
+
+/* Container for Logo & Navigation Links */
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+/* Logo */
+.nav-logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+/* Navigation Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 10px;  /* Reduced gap for tighter spacing */
+    margin: 0;  /* Remove default margins */
+    padding: 0;
+}
+
+.nav-links li {
+    display: inline;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;  /* Slightly smaller for cleaner layout */
+    padding: 6px 10px;  /* Reduced padding */
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    background: #444;
+    border-radius: 5px;
+}
+
+.search-box {
+  padding: 10px 15px;      /* Increase height */
+  font-size: 16px;         /* Bigger text */
+  border-radius: 25px;     /* Rounded */
+  border: 1px solid #ccc; 
+  width: 250px;            /* Adjust width */
+}
+.search-container {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border: 2px solid #ddd;
+    border-radius: 25px;
+    padding: 5px 12px;  /* Reduced padding */
+    width: 100%;
+    max-width: 400px;  /* Reduced max-width */
+    margin: 5px auto;  /* Less margin for a tighter layout */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.search-input {
+    border: none;
+    outline: none;
+    flex-grow: 1;
+    font-size: 14px;  /* Slightly smaller font size */
+    color: #333;
+}
+
+.search-btn {
+    background: none;
+    border: none;
+    font-size: 16px;  /* Reduced icon size */
+    cursor: pointer;
+    color: #aaa;
+}
+
+.search-btn:hover {
+    color: #555;
+}
+
+/* Swipeable Category Menu */
+.category-container {
+    display: flex;
+    overflow-x: auto;
+    white-space: nowrap;
+    background: #fff;
+    padding: 5px;  /* Reduced padding */
+    border-radius: 10px;
+    margin-top: 5px;  /* Reduced margin */
+    scrollbar-width: none;
+    width: 100%;
+}
+
+.category-container::-webkit-scrollbar {
+    display: none;
+}
+
+/* Category Buttons */
+.category-button {
+    padding: 6px 15px;  /* Reduced padding */
+    margin: 3px;  /* Reduced margin */
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 12px;  /* Smaller text for a more compact look */
+}
+
+.category-button:hover {
+    background: #f1f1f1;
+}
+
+/* Adjust Menu & Items Responsively */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .search-container {
+        width: 90%;
+    }
+
+    .category-container {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        max-width: 100%;
+    }
+
+    .category-button {
+        font-size: 10px;  /* Even smaller on mobile for better spacing */
+        padding: 5px 10px;
+    }
+}
+.add-menu-btn {
+    background-color: #28a745;
+    color: white;
+    padding: 8px 15px;
+    margin: 0 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+  }
+  
+  .add-menu-btn:hover {
+    background-color: #218838;
+  }
+  /* Navbar Container */
+.navbar {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(9135deg, #ffa500, #ff6347);
+  color: white;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.navbar-logo a {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin-left: auto;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #ffe082;
+}
+
+.logout-btn {
+  background: #ff6b6b;
+  border: none;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #ff3b3b;
+}
+
+/* Category Scroll */
+.category-container {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+  overflow-x: auto;
+  padding-bottom: 5px;
+  scrollbar-width: none; /* hide scrollbar in firefox */
+}
+
+.category-container::-webkit-scrollbar {
+  display: none; /* hide scrollbar in chrome */
+}
+
+.category-button {
+  background: white;
+  color: #333;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.category-button:hover {
+  background: #ffe082;
+  color: black;
+}
+
+/* Mobile Responsive */
+.menu-icon {
+  display: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+@media screen and (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    background: #764ba2;
+    padding: 15px;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    border-radius: 10px;
+  }
+  .nav-links.active {
+    display: flex;
+  }
+}
+
+.category-card {
+  display: inline-flex;
+  align-items: center;
+  background: #f4f4f4;
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+
+.category-name {
+  margin-right: 10px;
+  font-weight: 500;
+}
+
+.add-cart-btn {
+  background: #ff8400;
+  border: none;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: 0.2s;
+}
+
+.add-cart-btn:hover {
+  background: #0056b3;
+}
+
+.cart-link {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  color: #007bff;
+}
+/* Categories row */
+.category-container {
+  display: flex;
+  overflow-x: auto;
+  list-style: none;
+  padding: 8px 12px;
+  margin: 0;
+  scrollbar-width: none; /* hide scrollbar */
+}
+.category-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* Category pill button */
+.category-container li {
+  margin-right: 10px;
+}
+.category-button {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  padding: 6px 16px;
+  font-size: 14px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.category-button:hover {
+  background: #6c63ff;
+  color: #fff;
+  border-color: #6c63ff;
+}
